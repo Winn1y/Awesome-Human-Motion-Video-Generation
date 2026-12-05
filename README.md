@@ -12,10 +12,10 @@
 <img src='https://img.shields.io/badge/TechRxiv-PDF-green?style=flat&logo=TechRxiv&logoColor=green' alt='TechRxiv PDF'>
 </a>
 <img src='https://img.shields.io/badge/Awesome Survey-8A2BE2' alt='Survey'>
-<img src='https://img.shields.io/badge/Related Work-738+ Papers and 65+ Datasets-blue' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Related Work-751+ Papers and 65+ Datasets-blue' alt='MorePapers'>
 <br>
 <img src='https://img.shields.io/badge/Accepted by TPAMI-4BC88C' alt='under'>
-<img src='https://img.shields.io/badge/Update 🔥-2026.11.10-red' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Update 🔥-2026.12.05-red' alt='MorePapers'>
 <a href='https://zhuanlan.zhihu.com/p/2672965087'>
 <img src='https://img.shields.io/badge/知乎-论文笔记-0084ff?style=flat&logo=zhihu&logoColor=yellow' alt='知乎文章'>
 </a>
@@ -202,7 +202,38 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 ----
 
-**[2026/11/10] [V26.3 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods.**
+
+**[2026/12/05] [V26.4 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods.**
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.14307) TaoMate-R1: Temporal Role Specialization for Streaming Multi-Reference Video Generation (Audio, Audio-Driven Holistic Body Driving)  【阿里巴巴】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.15131) Duo: A Reciprocal World Model for Full-Duplex Interaction (Audio, Audio-Driven Holistic Body Driving)  【蚂蚁集团】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.18666) ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation (Visual, Pose-Guided Dance Video Generation)  【上海交通大学、北京科技大学、蒙纳士大学、马来亚大学、昆士兰大学、香港城市大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.33147) One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography (Audio, Audio-Driven Holistic Body Driving)  【斯坦福大学、LTX、特拉维夫大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.33296) CoSMo: A Compact Spectral Space of Body Motion in Video (Visual, Video-Guided Dance Video Generation)  【西蒙菲莎大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.37825) Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators (Text, Text2MotionVideo)  【清华大学、南京大学、vivo、南京大学】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.36824) HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing (评估方法)  【京东科技】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.37376) Social Interaction Video Generation Needs a Social Plan (Text, Text2MotionVideo)  【美国东北大学】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.38753) GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars (Visual, Pose-Guided Dance Video Generation)  【香港科技大学，蚂蚁集团】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.03219) KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation (Audio, Audio-Driven Holistic Body Driving)  【清华大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.05183) Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human (Audio, Lip Synchronization)  【Aifnet 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.05429) Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming (Audio, Audio-Driven Holistic Body Driving)  【清华大学、生数科技 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.05000) EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars (Audio, Audio-Driven Holistic Body Driving)  【浙江大学；伯恩茅斯大学；新加坡国立大学 】
+
+----
+
+[2026/11/10] [V26.3 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/26.3): Update Methods.
 
 
 [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.03394) TaoMate-HD: Progressive-Resolution Autoregressive Audio-Video Generation (Audio, Audio-Driven Holistic Body Driving)  【阿里巴巴集团；南京大学 】
