@@ -12,10 +12,10 @@
 <img src='https://img.shields.io/badge/TechRxiv-PDF-green?style=flat&logo=TechRxiv&logoColor=green' alt='TechRxiv PDF'>
 </a>
 <img src='https://img.shields.io/badge/Awesome Survey-8A2BE2' alt='Survey'>
-<img src='https://img.shields.io/badge/Related Work-751+ Papers and 65+ Datasets-blue' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Related Work-771+ Papers and 65+ Datasets-blue' alt='MorePapers'>
 <br>
 <img src='https://img.shields.io/badge/Accepted by TPAMI-4BC88C' alt='under'>
-<img src='https://img.shields.io/badge/Update 🔥-2026.12.05-red' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Update 🔥-2026.12.30-red' alt='MorePapers'>
 <a href='https://zhuanlan.zhihu.com/p/2672965087'>
 <img src='https://img.shields.io/badge/知乎-论文笔记-0084ff?style=flat&logo=zhihu&logoColor=yellow' alt='知乎文章'>
 </a>
@@ -202,8 +202,52 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 ----
 
+**[2026/12/30] [V26.5 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods.**
 
-**[2026/12/05] [V26.4 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods.**
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.10571) Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars (Audio, Head Pose Driving)  【香港科技大学（广州） 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.08696) D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing (Audio, Head Pose Driving)  【南京理工大学；浙江钱塘高等研究院】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.10066) MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation (Visual, Pose-Guided Dance Video Generation)  【亚利桑那州立大学、Adobe Research 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.10308) TianMu-Video: Advancing the Quality-Cost Pareto Frontier in E-Commerce Video Generation (Audio, Head Pose Driving)  【快手科技天幕实验室】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.13700) WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On (Visual, Try-On Video Generation)  【阿里巴巴集团 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.12409) MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation (Text, Text2MotionVideo)  【广东工业大学、广岛大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.15258) Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video (Audio, Audio-Driven Holistic Body Driving)  【多伦多大学；马克斯·普朗克信息学研究所】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.15464) Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast (Text, Text2MotionVideo)  【北卡罗来纳大学教堂山分校、Adobe、马里兰大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.19132) LightningHead: Audio-Driven DiT with Motion-Appearance Warping for Real-Time One-Shot Portrait Animation (Audio, Audio-Driven Holistic Body Driving)  【卡内基梅隆大学工程学院；山东建筑大学计算机科学与人工智能学院；North Model Labs；滑铁卢大学戴维·R·切里顿计算机科学学院；浙江大学控制科学与工程学院；复杂系统优化与智能调控重庆市高校重点实验室 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.16588) TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video (Visual, Try-On Video Generation)  【华南理工大学、巴塞罗那大学、计算机视觉中心（CVC）、谷歌、广东省多模态大数据智能分析重点实验室 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.34196) DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation (Text, Text2MotionVideo)  【北京大学（深圳研究生院）、复旦大学、清华大学、哈尔滨工业大学（深圳）、鹏城实验室 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.35768) Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence (Audio, Audio-Driven Holistic Body Driving)  【腾讯 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.41409) DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos (Visual, Video-Guided Dance Video Generation)  【南京大学、腾讯在线视频业务部、香港科技大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.43285) Subject-Consistent Multi-Shot Video Generation via Condition Selection (Visual, Video-Guided Dance Video Generation)  【浙江大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.42936) RenderSync: Streaming FLAME-to-Gaussian Avatars with Renderer-Guided Audio-Driven Motion (Audio, Head Pose Driving)  【德州农工大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.42025) LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation (Audio, Audio-Driven Holistic Body Driving)  【京东科技、上海交通大学、南开大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.46015) Baram Technical Report: Real-Time Audio-Driven Talking-Avatar Video Generation (Audio, Audio-Driven Holistic Body Driving)  【Neosapience 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.45409) YiMu: Direct Your Avatar in Real Time with Versatile Control (Audio, Audio-Driven Holistic Body Driving)  【华为研究院、香港科技大学、香港中文大学、香港城市大学 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.45408) GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction (Audio, Audio-Driven Holistic Body Driving)  【上海创智学院、复旦大学、上海交通大学、华中科技大学、华东师范大学、浙江大学、电子科技大学、北京航空航天大学、中国科学技术大学、香港中文大学、西湖大学、悉尼大学、香港科技大学（广州） 】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.46199) OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport (Audio, Head Pose Driving)  【AiShiWeiLai AI Research、吉林大学、华南理工大学、东北大学（沈阳） 】
+
+----
+
+[2026/12/05] [V26.4 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/26.4): Update Methods.
 
 [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.14307) TaoMate-R1: Temporal Role Specialization for Streaming Multi-Reference Video Generation (Audio, Audio-Driven Holistic Body Driving)  【阿里巴巴】
 
