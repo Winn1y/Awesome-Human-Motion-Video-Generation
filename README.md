@@ -12,10 +12,10 @@
 <img src='https://img.shields.io/badge/TechRxiv-PDF-green?style=flat&logo=TechRxiv&logoColor=green' alt='TechRxiv PDF'>
 </a>
 <img src='https://img.shields.io/badge/Awesome Survey-8A2BE2' alt='Survey'>
-<img src='https://img.shields.io/badge/Related Work-771+ Papers and 65+ Datasets-blue' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Related Work-773+ Papers and 65+ Datasets-blue' alt='MorePapers'>
 <br>
 <img src='https://img.shields.io/badge/Accepted by TPAMI-4BC88C' alt='under'>
-<img src='https://img.shields.io/badge/Update 🔥-2026.12.30-red' alt='MorePapers'>
+<img src='https://img.shields.io/badge/Update 🔥-2027.01.01-red' alt='MorePapers'>
 <a href='https://zhuanlan.zhihu.com/p/2672965087'>
 <img src='https://img.shields.io/badge/知乎-论文笔记-0084ff?style=flat&logo=zhihu&logoColor=yellow' alt='知乎文章'>
 </a>
@@ -202,7 +202,18 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 ----
 
-**[2026/12/30] [V26.5 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods.**
+
+**[2027/01/01] [V26.6 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/): Update Methods. 📍⭐⭐Happy New Year！⭐⭐📍**
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.47762) DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation (Audio, Audio-Driven Holistic Body Driving)  【字节跳动抖音】
+
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.47450) SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language (Visual, Video-Guided Dance Video Generation)  【纽约大学阿布扎比分校、ChatSign Technology 】
+
+----
+
+<details><summary> 2026 Year Historical Update. </summary>
+
+[2026/12/30] [V26.5 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/26.5): Update Methods.
 
 
 [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2612.10571) Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars (Audio, Head Pose Driving)  【香港科技大学（广州） 】
@@ -1119,6 +1130,11 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 ----
 
+</details>
+
+
+<details><summary> Historical Update. </summary>
+
 
 [2025/12/31] [V17.2 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/17.2): Update Methods.
 
@@ -1345,7 +1361,7 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 
 
-<details><summary> Historical Update. </summary>
+
 
 
 ----
