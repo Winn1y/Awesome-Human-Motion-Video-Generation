@@ -1133,7 +1133,7 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 </details>
 
 
-<details><summary> Historical Update. </summary>
+<details><summary> 2025 Year Historical Update. </summary>
 
 
 [2025/12/31] [V17.2 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/17.2): Update Methods.
@@ -2601,6 +2601,11 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 [2025/01/04] [V4.9 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/4.9): Update Methods. Happy New Year🎀
 
 [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2412.14531) Consistent Human Image and Video Generation with Spatially Conditioned Diffusion (Visual, Pose-Guided Dance Video Generation)
+
+</details>
+
+
+<details><summary> 2024 Year Historical Update. </summary>
 
 ----
 
