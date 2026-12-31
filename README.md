@@ -211,7 +211,7 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 
 ----
 
-<details><summary> 2026 Year Historical Update. </summary>
+<details><summary> 🐎 2026 Year Historical Update. </summary>
 
 [2026/12/30] [V26.5 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/26.5): Update Methods.
 
@@ -1133,7 +1133,7 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 </details>
 
 
-<details><summary> 2025 Year Historical Update. </summary>
+<details><summary> 🐍 2025 Year Historical Update. </summary>
 
 
 [2025/12/31] [V17.2 Vision](https://github.com/Winn1y/Awesome-Human-Motion-Video-Generation/tree/17.2): Update Methods.
@@ -2605,7 +2605,7 @@ Our paper has been accepted by TPAMI.🎉🎉🎉🎉🎉 Stay tuned for our upd
 </details>
 
 
-<details><summary> 2024 Year Historical Update. </summary>
+<details><summary> 🐉 2024 Year Historical Update. </summary>
 
 ----
 
